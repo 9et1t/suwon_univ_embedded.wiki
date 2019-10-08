@@ -1,4 +1,5 @@
 Welcome to the suwon_univ_embedded wiki!
+--------------------------
 위치에 따른 출발 시간 임박도 계산 시계 
 웹서버에 도착지, 도착정보 작성 , 아두이노 (gps 센서) gps 센싱 -> 
 API를 통해 날씨정보 획득
